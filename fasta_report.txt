@@ -1,0 +1,54 @@
+Sequence: NC_003197.2 Salmonella enterica subsp. enterica serovar Typhimurium str. LT2, complete genome
+Length: 4857450
+GC Content: 52.22%
+Composition:
+A: 1160904 (23.90%)
+T: 1159903 (23.88%)
+G: 1268221 (26.11%)
+C: 1268422 (26.11%)
+N: 0 (0.00%)
+Other: 0
+
+Sequence: AE006468.2 Salmonella enterica subsp. enterica serovar Typhimurium str. LT2, complete genome
+Length: 4857450
+GC Content: 52.22%
+Composition:
+A: 1160904 (23.90%)
+T: 1159903 (23.88%)
+G: 1268221 (26.11%)
+C: 1268422 (26.11%)
+N: 0 (0.00%)
+Other: 0
+
+Sequence: AL513382.1 Salmonella enterica subsp. enterica serovar Typhi str. CT18, complete chromosome
+Length: 4809037
+GC Content: 52.09%
+Composition:
+A: 1150204 (23.92%)
+T: 1153675 (23.99%)
+G: 1254485 (26.09%)
+C: 1250673 (26.01%)
+N: 0 (0.00%)
+Other: 0
+
+Sequence: AE009952.1 Yersinia pestis KIM10+, complete genome
+Length: 4600755
+GC Content: 47.64%
+Composition:
+A: 1200303 (26.09%)
+T: 1208599 (26.27%)
+G: 1101384 (23.94%)
+C: 1090469 (23.70%)
+N: 0 (0.00%)
+Other: 0
+
+Sequence: BX936398.1 Yersinia pseudotuberculosis IP32953 genome, complete sequence
+Length: 4744671
+GC Content: 47.61%
+Composition:
+A: 1241317 (26.16%)
+T: 1244398 (26.23%)
+G: 1135080 (23.92%)
+C: 1123876 (23.69%)
+N: 0 (0.00%)
+Other: 0
